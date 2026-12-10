@@ -1,156 +1,132 @@
 [[cufinufft]]
 arch = "x86_64"
-cuda = "11.8"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "9c7234d0181516810aa29ff6455517051d5f4f7c"
-lazy = true
-libc = "glibc"
-os = "linux"
-
-    [[cufinufft.download]]
-    sha256 = "0c12587634ec20161dd0bd15b3873e3767b38bd06f76b33f2ebfd1e7cc519c7a"
-    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.5.1+0/cufinufft.v2.5.1.x86_64-linux-gnu-cxx11-cuda+11.8.tar.gz"
-[[cufinufft]]
-arch = "x86_64"
-cuda = "12.0"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "d9c35563260b54f64dbb040cef4ac4d02847a731"
-lazy = true
-libc = "glibc"
-os = "linux"
-
-    [[cufinufft.download]]
-    sha256 = "1ff4ab6da042599c2bf417500094fd14354864920044c7595c8346c6fb42dbda"
-    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.5.1+0/cufinufft.v2.5.1.x86_64-linux-gnu-cxx11-cuda+12.0.tar.gz"
-[[cufinufft]]
-arch = "x86_64"
-cuda = "12.1"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "f1c68bb60cfabad519f3a101c222d36f034168ba"
-lazy = true
-libc = "glibc"
-os = "linux"
-
-    [[cufinufft.download]]
-    sha256 = "b6f8400680a13196d54b548f4dc486e18008f844eafe924d6d45314bccd3735d"
-    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.5.1+0/cufinufft.v2.5.1.x86_64-linux-gnu-cxx11-cuda+12.1.tar.gz"
-[[cufinufft]]
-arch = "x86_64"
-cuda = "12.2"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "5089b69240299068abc1a91c864b3218fe8161b5"
-lazy = true
-libc = "glibc"
-os = "linux"
-
-    [[cufinufft.download]]
-    sha256 = "c627201b5dbef43f54f092f2784ddad743c230c7e7bbff28ba291e15a16843eb"
-    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.5.1+0/cufinufft.v2.5.1.x86_64-linux-gnu-cxx11-cuda+12.2.tar.gz"
-[[cufinufft]]
-arch = "x86_64"
-cuda = "12.3"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "0dfd9c22fc71abddc06fb877cfa96c0dc38dd285"
-lazy = true
-libc = "glibc"
-os = "linux"
-
-    [[cufinufft.download]]
-    sha256 = "6d5a581bd342ace708af0f56753060b704d1e2773da40d5bfb6edceaf44b6203"
-    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.5.1+0/cufinufft.v2.5.1.x86_64-linux-gnu-cxx11-cuda+12.3.tar.gz"
-[[cufinufft]]
-arch = "x86_64"
 cuda = "12.4"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "79de449f195351bf1342a4c2601016c65fdb4ca1"
+git-tree-sha1 = "1d63b93e3338930a3172a42f128a664a948c4c66"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[cufinufft.download]]
-    sha256 = "89190a1497f4c2ad4de4b0fab05536ea678fef93dc7dff4176369d019796e043"
-    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.5.1+0/cufinufft.v2.5.1.x86_64-linux-gnu-cxx11-cuda+12.4.tar.gz"
+    sha256 = "c3202b979be8056af6da98977c8bdf4e74f414d037bcbb7dd09dde4555499553"
+    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+12.4.tar.gz"
 [[cufinufft]]
 arch = "x86_64"
 cuda = "12.5"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "adcdb62d70a242e197c9f8c935da6aa53c22dc2d"
+git-tree-sha1 = "876cad36ea9cf116f863c361fe96e1a80870901d"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[cufinufft.download]]
-    sha256 = "4c2e3a25817008eb9d8cf6398ff4d5007d9f136fcfbe51a4768ae96fb28cd1ff"
-    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.5.1+0/cufinufft.v2.5.1.x86_64-linux-gnu-cxx11-cuda+12.5.tar.gz"
+    sha256 = "379422182bc11da052ab5e5ed3af813400dbf3ce9c20438101ad31af19cd3438"
+    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+12.5.tar.gz"
 [[cufinufft]]
 arch = "x86_64"
 cuda = "12.6"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "cb0d2e32140ef472dfdae316004405cbe5f9a898"
+git-tree-sha1 = "dc3667bdb2fa727505bfaac31dfe763938c4d3bf"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[cufinufft.download]]
-    sha256 = "ad4890114810db66b77c508accbf32fa21831314e2514d508d47c7e73ef48246"
-    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.5.1+0/cufinufft.v2.5.1.x86_64-linux-gnu-cxx11-cuda+12.6.tar.gz"
+    sha256 = "d5a18d757899a0fa1880ee382caadbb08c22e2e05b759db37fc5f5382f903fa3"
+    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+12.6.tar.gz"
 [[cufinufft]]
 arch = "x86_64"
 cuda = "12.8"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2ffc1a886f2f919dae8ef5ac67c55893a3d4f561"
+git-tree-sha1 = "23b453569df6fcf9c928f9d760607393e0a0ccb4"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[cufinufft.download]]
-    sha256 = "4e7ff4bbff8b79ff1c062ee56aca1d95d4b2ef4d3b260501f50a069e6c0e553c"
-    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.5.1+0/cufinufft.v2.5.1.x86_64-linux-gnu-cxx11-cuda+12.8.tar.gz"
+    sha256 = "c30bfa545d899860306333cf90c790707bff51bb970621e9a6f715d36314c231"
+    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+12.8.tar.gz"
 [[cufinufft]]
 arch = "x86_64"
 cuda = "12.9"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "493974a3bab2b980896e0fcc5f1f91dbf2e02fa8"
+git-tree-sha1 = "e38ac678b7ebfc108d6bcd56511428b034c98495"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[cufinufft.download]]
-    sha256 = "43e5e149f3970c8473026606a35798e1a2416667ba666de69ceb1a5d53ab4f63"
-    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.5.1+0/cufinufft.v2.5.1.x86_64-linux-gnu-cxx11-cuda+12.9.tar.gz"
+    sha256 = "e7e423f11215bbe029d0e62acbdc0e7463ae81cca87fe86a2a05fc4ff3310c41"
+    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+12.9.tar.gz"
 [[cufinufft]]
 arch = "x86_64"
 cuda = "13.0"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bb6f0729b65594650b35e9566e2ecd624a4a16a4"
+git-tree-sha1 = "514d1ad831fe9e6193c88d06d52ed4acb23d1e2f"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[cufinufft.download]]
-    sha256 = "3de28bb36f8e3fbff1d3ded4810ca3abac45ea22f6730a78031090cb35d35a52"
-    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.5.1+0/cufinufft.v2.5.1.x86_64-linux-gnu-cxx11-cuda+13.0.tar.gz"
+    sha256 = "b3b760b741424baaab8e6b17df473b0f9cd6eeba5cf2e24af645c63b8003d572"
+    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+13.0.tar.gz"
 [[cufinufft]]
 arch = "x86_64"
 cuda = "13.1"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9e2caa4d94e76253471d6d8b22655b961f8f3943"
+git-tree-sha1 = "157cff92950a939cea0eedf983e878ad6505cc4b"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[cufinufft.download]]
-    sha256 = "bdf63452c5614e88f058b5da07693cb702068db5fba497770b23e16dc68c0c15"
-    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.5.1+0/cufinufft.v2.5.1.x86_64-linux-gnu-cxx11-cuda+13.1.tar.gz"
+    sha256 = "cf591b82589fcd60c4a967624ec6618c7112826c2538de8ca48ecf2d0535bdce"
+    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+13.1.tar.gz"
 [[cufinufft]]
 arch = "x86_64"
 cuda = "13.2"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5bb08e97e9283e5e8075b68c5c73de59b8d3826c"
+git-tree-sha1 = "4a3862402893da3373fedc11c3692d0f47140067"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[cufinufft.download]]
-    sha256 = "5f6f9f81bc44dae903a127b2000a8c139a1551914819b42f14774e06209561cd"
-    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.5.1+0/cufinufft.v2.5.1.x86_64-linux-gnu-cxx11-cuda+13.2.tar.gz"
+    sha256 = "3ce3a58b1771eb400e228ed553611e814bee975b68bb5143fd6e968617b456b2"
+    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+13.2.tar.gz"
+[[cufinufft]]
+arch = "x86_64"
+cuda = "13.3"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "944d869ed56af319b518aae58b79b537a2c7fa4f"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[cufinufft.download]]
+    sha256 = "7dab6a2b127256fb81afc833400d8557000108c28bd1b3569931d0f26871df39"
+    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+13.3.tar.gz"
+[[cufinufft]]
+arch = "x86_64"
+cuda = "13.4"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "3a00ab70d08a0f9f46304a734f3e2c6b5602fa63"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[cufinufft.download]]
+    sha256 = "f669b1677a3885c138fce0d87c47fa8ccdd493f50bd846a81c76f50e44850edb"
+    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+13.4.tar.gz"
+[[cufinufft]]
+arch = "x86_64"
+cuda = "13.5"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "3100844ccf76f51d134acac40ee505752d94cdd4"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[cufinufft.download]]
+    sha256 = "426efd81d1423a69e18556043b14686610b56169d18129857c0cce6e94621a4f"
+    url = "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+13.5.tar.gz"
